@@ -6,7 +6,7 @@ The Project is focused on dealing with a number of different categories of energ
 
 Each category of energy efficiency goods - is a separate entity - record where all the information related to this specific category is contained. `category` object contains a general information and description:
 
-``{
+```{
   "category": {
     "id": "",
     "title": "Directional Lighting",
@@ -17,7 +17,9 @@ Each category of energy efficiency goods - is a separate entity - record where a
       "description":"Lighting equipment and electric lamps"
     }
   }
-}``
+}
+
+
 
 **Category items**
 
