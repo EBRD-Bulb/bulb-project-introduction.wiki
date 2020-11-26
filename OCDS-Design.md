@@ -25,7 +25,8 @@ Each category of energy efficiency goods - is a separate entity - record where a
 
 To specify a list of the types of goods available under this category items array is included inside category. Each item element together with a general information contains also a link to the eGP eCatalogue system described as an additionalClassification  
 
-```{
+```
+{
   "category": {
     "items": [
       {
@@ -86,13 +87,15 @@ To specify a list of the types of goods available under this category items arra
       }
     ]
   }
-}```
+}
+```
 
 **Category criteria**
 
 In order to reflect a decision making tree, a `criteria` array is included into the category according to [ocds_requirements_extension](https://github.com/open-contracting-extensions/ocds_requirements_extension). These `criteria` describe the sequence of related questions, where answers are needed to reflect the specific needs that the Procuring Entity intends to purchase.
 
-```{
+```
+{
   "category": {
     "criteria": [
       {
@@ -481,13 +484,15 @@ In order to reflect a decision making tree, a `criteria` array is included into 
       }
     ]
   }
-}```
+}
+```
 
 **Category conversions**
 
 In order to allow calculation of available valiants once Procuring Entities' need is captured, `conversions` block is also included into `category` according to [eOCDS-conversions](https://github.com/eOCDS-Extensions/eOCDS-conversions) 
 
-```{
+```
+{
   "category": {
     "conversions":[
       {
@@ -525,7 +530,8 @@ In order to allow calculation of available valiants once Procuring Entities' nee
       }  
     ]
   }
-}```
+}
+```
 
 ### ****Requisition****
 
@@ -535,7 +541,8 @@ Having all the options available under this category and described with a criter
 
 In order to reflect values and features selected by Procuring Entity while identifying its need, one more high-level object - `requestedNeed` is used. All the answers by Procuring entity reflected here as a `requirementResponses` array according to [ocds_requirements_extension](https://github.com/open-contracting-extensions/ocds_requirements_extension) : 
 
-```{
+```
+{
   "requestedNeed": {
     "id":"",
     "date": "",
@@ -560,7 +567,8 @@ In order to reflect values and features selected by Procuring Entity while ident
       }
     ]
   }
-}```
+}
+```
 
 ### Calculation
 
@@ -575,7 +583,8 @@ Each item element of this array together with a general information contains als
 - average value of price for the SKUs available in eGP eCatalogue (calculated dynamically using price range from relevant profile of eGP eCatalogue)
 - array of the specific SKUs available in eGP eCatalogue  (taken from relevant profile of eGP eCatalogue)   
 
-```{
+```
+{
   "availableVariants": [
     {
       "id": "",
@@ -649,4 +658,5 @@ Each item element of this array together with a general information contains als
       "relatedProducts": []
     }
   ]
-}```
+}
+```
