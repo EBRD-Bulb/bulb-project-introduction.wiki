@@ -35,7 +35,9 @@ Dedicated business intelligence tool to track energy-efficient products procurem
 
 New approaches to energy-sensitive products procurement are widely promoted by the SoE “ProZorro”, SI CPB “Professional Procurement”, and other stakeholders.
 
-**GitHub repository:** [https://github.com/EBRD-Bulb](https://github.com/EBRD-Bulb)
-**Detailed case study:**
-**Other websites:** [www.infobox.prozorro.org/EnergyEfficiency](http://www.infobox.prozorro.org/EnergyEfficiency)
+***
+
+- **GitHub repository:** [https://github.com/EBRD-Bulb](https://github.com/EBRD-Bulb)
+- **Detailed case study:**
+- **Other websites:** [www.infobox.prozorro.org/EnergyEfficiency](http://www.infobox.prozorro.org/EnergyEfficiency)
 
